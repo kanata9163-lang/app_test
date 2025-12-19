@@ -1,0 +1,7 @@
+{
+  "name": "InstaGen Pro",
+  "description": "High-end Instagram feed generator using Gemini 3 Pro Image (Nanobanana Pro). Effortlessly create batches of high-quality posts with consistent themes and custom reference images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
